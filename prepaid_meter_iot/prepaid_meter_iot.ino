@@ -26,8 +26,8 @@
 #define RELAY_OFF   LOW
 
 // ---------- Global Settings  ----------
-const char* WIFI_SSID   = "vivo Y17s";       // 2.4 GHz network
-const char* WIFI_PASS   = "addychan";
+const char* WIFI_SSID   = "wifi_name";       // 2.4 GHz network
+const char* WIFI_PASS   = "XXXXXXXXXX";   //Your password
 const char* AP_SSID     = "PrepaidMeter";         // fallback network
 const char* AP_PASS     = "meter1234";
 const char* ADMIN_USER  = "admin";
