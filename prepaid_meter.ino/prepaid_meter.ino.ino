@@ -36,7 +36,7 @@ const uint32_t SAVE_INTERVAL   = 30000;   // save balance to flash at most every
 // ---------- OLED ----------
 Adafruit_SSD1306 display(128, 64, &Wire, -1);
 
-// ---------- Keypad (copy your working arrays from keypadtest if you changed them) ----------
+// ---------- Keypad  ----------
 const byte ROWS = 4, COLS = 3;
 char keys[ROWS][COLS] = {
   {'1','2','3'},
